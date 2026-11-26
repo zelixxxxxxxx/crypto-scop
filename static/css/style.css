@@ -1,0 +1,676 @@
+
+
+/* =====================================
+   CRYPTOSCOPE - STYLE GENERAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d1a;
+    color: #e8edf8;
+}
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* =====================================
+   SIDEBAR
+===================================== */
+
+.sidebar {
+    width: 240px;
+    min-width: 240px;
+    background: #0d1425;
+    border-right: 1px solid #1c2942;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 55px;
+}
+
+.logo-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2563eb, #8b5cf6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 21px;
+}
+
+.logo h1 {
+    font-size: 20px;
+}
+
+.menu-title {
+    color: #687895;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin: 0 0 18px 12px;
+}
+
+.side-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.side-nav a {
+    text-decoration: none;
+    color: #8795af;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.side-nav a:hover,
+.side-nav a.active {
+    background: linear-gradient(90deg, #1d4ed8, #263d83);
+    color: white;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+.sidebar-info {
+    background: #141f35;
+    border: 1px solid #243656;
+    border-radius: 12px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.sidebar-info span {
+    font-size: 25px;
+    color: #8b5cf6;
+}
+
+.sidebar-info small {
+    color: #8795af;
+    font-size: 11px;
+}
+
+/* =====================================
+   CONTENU PRINCIPAL
+===================================== */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.breadcrumb {
+    color: #71809d;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.topbar h2 {
+    font-size: 25px;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #9aa8c0;
+    font-size: 13px;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    background: #00d68f;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #00d68f;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    margin-left: 15px;
+    border-radius: 50%;
+    background: #263d83;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* =====================================
+   PRESENTATION
+===================================== */
+
+.welcome {
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #5b8cff;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.welcome h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    color: #8795af;
+    font-size: 15px;
+}
+
+/* =====================================
+   CARTES CRYPTO
+===================================== */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.crypto-card {
+    padding: 23px;
+    border-radius: 16px;
+    border: 1px solid #263656;
+    background: linear-gradient(135deg, #172b49, #101a2e);
+    min-width: 0;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.crypto-card:hover {
+    transform: translateY(-3px);
+    border-color: #5479bd;
+}
+
+.bitcoin {
+    background: linear-gradient(135deg, #392714, #191b2b);
+    border-color: #765126;
+}
+
+.ethereum {
+    background: linear-gradient(135deg, #123b36, #101a2e);
+    border-color: #23695c;
+}
+
+.solana {
+    background: linear-gradient(135deg, #321b4b, #101a2e);
+    border-color: #69418e;
+}
+
+.card-purple {
+    background: linear-gradient(135deg, #24204a, #101a2e);
+    border-color: #51438e;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.card-top p {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.card-top small {
+    color: #8795af;
+    font-size: 12px;
+}
+
+.coin-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #ffffff12;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.crypto-card h3 {
+    font-size: 25px;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   VARIATIONS
+===================================== */
+
+.crypto-change,
+.neutral,
+.positive,
+.negative {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.positive {
+    color: #00d68f;
+}
+
+.negative {
+    color: #ff5370;
+}
+
+.neutral {
+    color: #8795af;
+}
+
+/* =====================================
+   PANNEAUX
+===================================== */
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+.panel {
+    background: #101a2d;
+    border: 1px solid #233451;
+    border-radius: 15px;
+    padding: 24px;
+    margin-bottom: 22px;
+    min-width: 0;
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.panel-header h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.panel-header p {
+    color: #8190aa;
+    font-size: 13px;
+}
+
+.panel-header a {
+    color: #6d9aff;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.panel-header a:hover {
+    color: #a8c5ff;
+}
+
+.tag {
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #1d3152;
+    color: #a9c4ff;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+/* =====================================
+   GRAPHIQUE BITCOIN - CHART.JS
+===================================== */
+
+.chart-panel {
+    min-width: 0;
+}
+
+.chart-placeholder {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    padding: 10px;
+    background: linear-gradient(180deg, #14233d, #101a2d);
+    border-radius: 11px;
+    border: 1px solid #1d304e;
+}
+
+#bitcoinChart {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+/* =====================================
+   MARCHE RECENT
+===================================== */
+
+.market-item {
+    display: flex;
+    align-items: center;
+    padding: 16px 10px;
+    border-bottom: 1px solid #24324a;
+    gap: 12px;
+}
+
+.market-item:last-child {
+    border-bottom: none;
+}
+
+.market-coin {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    flex-shrink: 0;
+}
+
+.btc {
+    background: #573b1d;
+    color: #ffb44a;
+}
+
+.eth {
+    background: #263c72;
+    color: #9bb5ff;
+}
+
+.sol {
+    background: #49306c;
+    color: #d3a7ff;
+}
+
+.market-name {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1;
+}
+
+.market-name strong {
+    font-size: 13px;
+}
+
+.market-name small {
+    color: #8795af;
+    font-size: 11px;
+}
+
+.market-price {
+    font-size: 13px;
+    color: #aab8d0;
+    white-space: nowrap;
+}
+
+/* =====================================
+   TABLEAU DU MARCHE
+===================================== */
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+th {
+    text-align: left;
+    padding: 15px 10px;
+    color: #8190aa;
+    font-size: 12px;
+    font-weight: normal;
+    border-bottom: 1px solid #263656;
+}
+
+td {
+    padding: 17px 10px;
+    font-size: 13px;
+    border-bottom: 1px solid #202e46;
+}
+
+tbody tr {
+    transition: background 0.2s;
+}
+
+tbody tr:hover {
+    background: #182640;
+}
+
+.table-change.positive {
+    color: #00d68f;
+}
+
+.table-change.negative {
+    color: #ff5370;
+}
+
+.table-change.neutral {
+    color: #8795af;
+}
+
+/* =====================================
+   ANALYSES
+===================================== */
+
+.rules-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.rule-card {
+    background: #14213a;
+    border: 1px solid #263957;
+    border-radius: 12px;
+    padding: 20px;
+    transition: transform 0.2s;
+}
+
+.rule-card:hover {
+    transform: translateY(-3px);
+}
+
+.rule-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    font-size: 21px;
+}
+
+.blue {
+    background: #1e3a70;
+    color: #72a5ff;
+}
+
+.purple {
+    background: #38265b;
+    color: #b18aff;
+}
+
+.green {
+    background: #174b3e;
+    color: #00d68f;
+}
+
+.rule-card h4 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.rule-card p {
+    color: #8795af;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* =====================================
+   PIED DE PAGE
+===================================== */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #71809d;
+    font-size: 12px;
+    padding: 22px 0;
+}
+
+/* =====================================
+   RESPONSIVE TABLETTE
+===================================== */
+
+@media (max-width: 1100px) {
+
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .rules-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* =====================================
+   RESPONSIVE MOBILE
+===================================== */
+
+@media (max-width: 700px) {
+
+    .sidebar {
+        width: 65px;
+        min-width: 65px;
+        padding: 20px 8px;
+    }
+
+    .logo {
+        justify-content: center;
+        margin-bottom: 35px;
+    }
+
+    .logo h1,
+    .menu-title,
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .side-nav a {
+        font-size: 0;
+        text-align: center;
+        padding: 13px 5px;
+    }
+
+    .main-content {
+        padding: 18px 12px;
+    }
+
+    .topbar h2 {
+        font-size: 19px;
+    }
+
+    .topbar-right {
+        font-size: 10px;
+        gap: 6px;
+    }
+
+    .welcome h2 {
+        font-size: 22px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .crypto-card {
+        padding: 14px;
+    }
+
+    .crypto-card h3 {
+        font-size: 18px;
+    }
+
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .chart-placeholder {
+        height: 240px;
+    }
+
+    .rules-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .panel {
+        padding: 15px;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+
+}
+
+/* =====================================
+   PETITS ECRANS
+===================================== */
+
+@media (max-width: 380px) {
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar-right span:not(.status-dot) {
+        display: none;
+    }
+
+}
